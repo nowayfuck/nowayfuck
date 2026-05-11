@@ -2,16 +2,16 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=180&section=header&text=Vinicius%20Barcelos&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
 
-# 👋 Olá, eu sou **Vinicius Barcelos**
+# Vinicius Barcelos
 
-### Desenvolvedor Front-End Sênior • Dev de Plugins Minecraft Java & Bedrock
+### Front-End Developer • Minecraft Plugin Developer • Java & Bedrock Systems
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=A855F7&center=true&vCenter=true&width=900&lines=Desenvolvedor+Front-End+S%C3%AAnior;Dev+de+Plugins+Minecraft+Java+%26+Bedrock;Python+%7C+C+%7C+C%2B%2B+%7C+C%23+%7C+Java+%7C+React;APIs+%7C+Dashboards+%7C+Sistemas+Customizados" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=850&lines=Front-End+Developer;Minecraft+Plugin+Developer;Java+%7C+React+%7C+Python+%7C+Supabase;Interfaces+modernas+e+sistemas+customizados" alt="Typing SVG" />
 
 <br>
 
 <a href="mailto:vbfr2011@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-vbfr2011%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-vbfr2011%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <img src="https://img.shields.io/badge/Discord-nowayissexx-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
@@ -24,92 +24,166 @@
 
 ---
 
-## 🚀 Sobre mim
+## Sobre mim
 
-Sou **Vinicius Barcelos**, **Desenvolvedor Front-End Sênior** e **desenvolvedor de plugins para Minecraft Java e Bedrock**.
+Sou **Vinicius Barcelos**, desenvolvedor focado em **front-end**, **sistemas web** e **plugins para servidores Minecraft Java e Bedrock**.
 
-Tenho foco em criar **interfaces modernas**, **sistemas performáticos**, **plugins personalizados**, **dashboards**, **APIs** e ferramentas completas para servidores, aplicações web e projetos digitais.
+Trabalho criando interfaces modernas, painéis administrativos, integrações com banco de dados, automações e sistemas personalizados para servidores e aplicações web.
 
-Gosto de transformar ideias em projetos reais, com visual bonito, boa performance, organização e código limpo.
-
----
-
-## 🧠 Minhas especialidades
-
-- 🎨 Desenvolvimento **Front-End**
-- ⚙️ Desenvolvimento de **plugins para Minecraft Java**
-- 🌐 Integrações e sistemas para **Minecraft Bedrock**
-- 🔌 APIs, dashboards e painéis administrativos
-- 🧩 Sistemas customizados para servidores
-- 🖥️ Aplicações web modernas
-- 🤖 Automações e ferramentas internas
-- 📦 Organização de projetos e documentação técnica
-- 🚀 Interfaces com foco em experiência do usuário
+Tenho interesse em projetos com boa experiência visual, organização de código, performance e integração entre diferentes tecnologias.
 
 ---
 
-## 🛠️ Tecnologias que uso
+## Áreas de atuação
+
+- Desenvolvimento **Front-End**
+- Criação de **plugins para Minecraft Java**
+- Sistemas e integrações para servidores **Java & Bedrock**
+- Dashboards administrativos
+- APIs e integrações externas
+- Sistemas com banco de dados
+- Ferramentas internas e automações
+- Interfaces modernas, responsivas e organizadas
+
+---
+
+## Linguagens de programação
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,cs,java,react,js,ts,html,css,nodejs,nextjs,git,github,vscode,idea,mysql,mongodb" />
+<img src="https://skillicons.dev/icons?i=python,c,cpp,cs,java,js,ts" />
 
 </div>
 
----
-
-## 💻 Stack principal
-
-| Área | Tecnologias |
+| Linguagem | Uso principal |
 |---|---|
-| **Front-End** | React, Next.js, HTML, CSS, JavaScript, TypeScript |
-| **Back-End/API** | Node.js, Java, Python |
-| **Minecraft Dev** | Java, Paper, Spigot, Bukkit, Bedrock Integrations |
-| **Linguagens** | Python, C, C++, C#, Java, JavaScript |
-| **Banco de Dados** | MySQL, MongoDB |
-| **Ferramentas** | Git, GitHub, IntelliJ IDEA, VS Code |
+| **Java** | Plugins Minecraft, sistemas para servidores, back-end |
+| **JavaScript** | Front-end, aplicações web e integrações |
+| **TypeScript** | Projetos React/Next.js mais organizados |
+| **Python** | Automações, scripts e ferramentas |
+| **C** | Estudos de baixo nível e lógica de programação |
+| **C++** | Sistemas, performance e projetos avançados |
+| **C#** | Aplicações desktop, ferramentas e sistemas |
 
 ---
 
-## 🧩 Minecraft Development
+## Front-End
 
-Trabalho com desenvolvimento de sistemas e plugins para servidores Minecraft, incluindo:
+<div align="center">
 
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,nodejs" />
+
+</div>
+
+Trabalho com criação de interfaces web modernas, responsivas e bem estruturadas, utilizando tecnologias atuais do ecossistema front-end.
+
+| Tecnologia | Aplicação |
+|---|---|
+| **React** | Interfaces dinâmicas e componentes reutilizáveis |
+| **Next.js** | Aplicações web modernas e projetos full stack |
+| **HTML5** | Estruturação de páginas |
+| **CSS3** | Estilização, responsividade e animações |
+| **Tailwind CSS** | Interfaces rápidas, limpas e consistentes |
+| **Node.js** | APIs, ferramentas e integração com front-end |
+
+---
+
+## Banco de dados e back-end
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=supabase,mysql,mongodb,nodejs" />
+
+</div>
+
+| Tecnologia | Uso |
+|---|---|
+| **Supabase** | Banco de dados, autenticação, APIs e projetos full stack |
+| **MySQL** | Dados relacionais para sistemas e plugins |
+| **MongoDB** | Dados flexíveis para aplicações modernas |
+| **Node.js** | APIs e serviços para aplicações web |
+| **Java** | Sistemas back-end e plugins Minecraft |
+
+---
+
+## Minecraft Development
+
+Desenvolvo soluções para servidores Minecraft com foco em organização, performance e experiência do jogador.
+
+### Java
+
+- Plugins para **Paper**
+- Plugins para **Spigot**
+- Plugins para **Bukkit**
 - Sistemas de comandos personalizados
-- Plugins para servidores Paper/Spigot/Bukkit
-- Integrações com banco de dados
-- Sistemas de economia
 - Menus interativos
+- Sistemas de economia
 - Eventos customizados
-- Dashboards externos
-- Ferramentas administrativas
-- Sistemas para servidores Java & Bedrock
-- Otimização e organização de servidores
-- Integração com APIs e serviços externos
+- Integrações com banco de dados
+- Sistemas administrativos
+- Logs, permissões e ferramentas para equipe
+
+### Bedrock
+
+- Sistemas e integrações para servidores com suporte a Bedrock
+- Compatibilidade com redes Java & Bedrock
+- Estruturas para servidores crossplay
+- Integrações externas para painéis e dashboards
 
 ---
 
-## 📌 Projetos em destaque
+## Ferramentas e ambiente de desenvolvimento
 
-### 🔥 Plugins Minecraft
+<div align="center">
 
-Desenvolvimento de plugins personalizados para servidores Minecraft, com foco em performance, segurança, comandos customizados e experiência do jogador.
+<img src="https://skillicons.dev/icons?i=vscode,idea,git,github,windows" />
 
-### 🌐 Dashboards Web
+</div>
 
-Criação de painéis modernos para gerenciamento de servidores, jogadores, comandos, estatísticas, logs e sistemas internos.
-
-### 🎨 Interfaces Front-End
-
-Sites, landing pages, aplicações web e interfaces modernas usando React, JavaScript, HTML, CSS e tecnologias atuais.
-
-### ⚙️ Automações
-
-Scripts, ferramentas e sistemas para facilitar tarefas repetitivas, organização de dados e integração entre plataformas.
+| Ferramenta | Como uso |
+|---|---|
+| **Visual Studio Code** | Front-end, React, Next.js, APIs, scripts e projetos web |
+| **IntelliJ IDEA** | Java, plugins Minecraft, Maven/Gradle e projetos maiores |
+| **Git** | Versionamento de código |
+| **GitHub** | Organização de projetos, portfólio e documentação |
+| **Windows** | Ambiente principal de desenvolvimento |
 
 ---
 
-## 📊 Estatísticas do GitHub
+## Projetos que costumo desenvolver
+
+### Plugins Minecraft
+
+Plugins personalizados para servidores, com sistemas próprios de comandos, menus, eventos, economia, permissões e integração com banco de dados.
+
+### Dashboards
+
+Painéis web para gerenciamento de servidores, jogadores, comandos, estatísticas, logs e dados administrativos.
+
+### Interfaces Web
+
+Sites, landing pages, aplicações responsivas e interfaces modernas com foco em visual, usabilidade e organização.
+
+### Automações
+
+Scripts e ferramentas para reduzir tarefas repetitivas, organizar dados e conectar sistemas diferentes.
+
+---
+
+## Stack principal
+
+| Categoria | Tecnologias |
+|---|---|
+| **Front-End** | React, Next.js, HTML, CSS, Tailwind CSS, JavaScript, TypeScript |
+| **Back-End** | Node.js, Java, Python |
+| **Minecraft** | Java, Paper, Spigot, Bukkit, Java & Bedrock integrations |
+| **Banco de Dados** | Supabase, MySQL, MongoDB |
+| **IDEs** | Visual Studio Code, IntelliJ IDEA |
+| **Versionamento** | Git, GitHub |
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
@@ -121,28 +195,21 @@ Scripts, ferramentas e sistemas para facilitar tarefas repetitivas, organizaçã
 
 ---
 
-## 🏆 Troféus
+## Tecnologias em destaque
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=nowayfuck&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&margin-h=8" />
+<img src="https://img.shields.io/badge/Java-8B5CF6?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Supabase-16A34A?style=for-the-badge&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-2563EB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Minecraft%20Plugins-22C55E?style=for-the-badge&logo=minecraft&logoColor=white" />
 
 </div>
 
 ---
 
-## 🔥 Atualmente focado em
-
-- Melhorar projetos como **Front-End Developer**
-- Criar plugins avançados para **Minecraft Java**
-- Desenvolver sistemas para servidores **Java & Bedrock**
-- Construir dashboards modernos e animados
-- Criar aplicações com visual profissional
-- Escrever código limpo, organizado e escalável
-
----
-
-## 🌎 Contato
+## Contato
 
 <div align="center">
 
@@ -162,7 +229,7 @@ Scripts, ferramentas e sistemas para facilitar tarefas repetitivas, organizaçã
 
 <div align="center">
 
-### 💜 Código limpo, visual bonito e sistemas que realmente funcionam.
+### Construindo interfaces, sistemas e plugins com foco em performance, organização e experiência.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=120&section=footer" />
 
