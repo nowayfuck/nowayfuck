@@ -1,20 +1,26 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:A855F7,100:EC4899&height=160&section=header&text=noway&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=35" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0F0F,45:7C3AED,100:EC4899&height=170&section=header&text=noway&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35" />
 
 # 👾 noway
 
-### Desenvolvedor de Bots Discord • Sites • Front-End • Paper Plugins
+### Discord Bot Developer • Front-End Developer • Paper Plugin Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=800&lines=Front-End+Developer;Discord+Bot+Developer;Paper+Plugin+Developer;HTML+%7C+CSS+%7C+JS+%7C+TS;Node.js+%7C+Python+%7C+MongoDB;Aprendendo+Back-End" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=850&lines=Desenvolvedor+de+Bots+Discord;Criador+de+Sites+Modernos;Especializado+em+Front-End;Paper+Plugin+Developer;HTML+%7C+CSS+%7C+JS+%7C+TS;Node.js+%7C+Python+%7C+MongoDB;Aprendendo+Back-End" alt="Typing SVG" />
 
-<br>
+<br><br>
 
 <img src="https://img.shields.io/badge/Discord-nowayissex-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 
 <a href="https://guns.lol/noway">
-  <img src="https://img.shields.io/badge/Perfil-guns.lol/noway-111827?style=for-the-badge&logo=firefox&logoColor=A855F7" />
+  <img src="https://img.shields.io/badge/Perfil-guns.lol%2Fnoway-111827?style=for-the-badge&logo=firefox&logoColor=A855F7" />
 </a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Google%20Antigravity-111827?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/MongoDB-111827?style=for-the-badge&logo=mongodb&logoColor=47A248" />
+<img src="https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=node.js&logoColor=5FA04E" />
 
 </div>
 
@@ -24,11 +30,11 @@
 
 Eu sou **noway**, desenvolvedor focado em criar **bots de Discord**, **sites modernos**, **interfaces bonitas** e **plugins Paper para Minecraft**.
 
-Meu foco principal é **Front-End**, criando layouts responsivos, organizados e com visual marcante usando **HTML**, **CSS**, **JavaScript** e **TypeScript**.
+Minha especialidade principal é **Front-End**, criando páginas, interfaces, dashboards e layouts com visual marcante usando **HTML**, **CSS**, **JavaScript** e **TypeScript**.
 
-Também desenvolvo projetos com **Node.js**, **Python** e **MongoDB**, além de estar evoluindo cada vez mais em **Back-End** para criar sistemas mais completos, APIs, painéis e integrações.
+Também desenvolvo projetos com **Node.js**, **Python** e **MongoDB**, além de estar aprendendo cada vez mais **Back-End** para criar sistemas completos, APIs, painéis e integrações.
 
-Gosto de fazer projetos com visual limpo, animações boas, código organizado e uma experiência que realmente chama atenção.
+Gosto de criar projetos com estilo, animações suaves, código organizado e uma experiência visual que realmente chama atenção.
 
 ---
 
@@ -37,11 +43,12 @@ Gosto de fazer projetos com visual limpo, animações boas, código organizado e
 * 🤖 Bots personalizados para Discord
 * 🌐 Sites modernos e responsivos
 * 🎨 Interfaces Front-End bonitas e animadas
-* 🧩 Plugins Paper para servidores Minecraft
+* ⛏️ Plugins Paper para Minecraft
 * 🛠️ Dashboards e painéis administrativos
 * 🔗 Integrações com APIs
 * 🗃️ Sistemas usando MongoDB
-* 🧠 Estudando e evoluindo em Back-End
+* 🧠 Aprendendo Back-End
+* 🚀 Projetos com visual forte e bem organizado
 
 ---
 
@@ -49,62 +56,69 @@ Gosto de fazer projetos com visual limpo, animações boas, código organizado e
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,python,mongodb,discord,java" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,python,mongodb,discord,java,git,github" />
 
 </div>
 
-| Área               | Tecnologias                         |
-| ------------------ | ----------------------------------- |
-| **Front-End**      | HTML, CSS, JavaScript, TypeScript   |
-| **Back-End**       | Node.js, Python                     |
-| **Banco de Dados** | MongoDB                             |
-| **Discord Bots**   | Node.js, JavaScript, TypeScript     |
-| **Minecraft**      | Paper Plugins                       |
-| **Estudos atuais** | Back-End, APIs e sistemas completos |
+| Área               | Tecnologias                                    |
+| ------------------ | ---------------------------------------------- |
+| **Front-End**      | HTML, CSS, JavaScript, TypeScript              |
+| **Back-End**       | Node.js, Python                                |
+| **Banco de Dados** | MongoDB                                        |
+| **Discord Bots**   | Node.js, JavaScript, TypeScript                |
+| **Minecraft**      | Paper Plugins, Java                            |
+| **Ferramentas**    | Google Antigravity, IntelliJ IDEA, Git, GitHub |
+| **Estudando**      | Back-End, APIs e sistemas completos            |
 
 ---
 
 ## 🎨 Front-End
 
-Tenho foco em criar interfaces com visual bonito, moderno e organizado.
+Tenho foco em criar interfaces bonitas, modernas e bem organizadas.
 
 * Layouts responsivos
-* Animações suaves
-* Páginas modernas
-* Dashboards
+* Sites modernos
 * Landing pages
+* Dashboards
+* Animações leves
 * Componentes bonitos
-* Experiência visual bem trabalhada
-* Código limpo e fácil de manter
+* Design limpo
+* Boa experiência visual
+* Código organizado
+* Interfaces para desktop e mobile
 
 ---
 
 ## 🤖 Discord Bots
 
-Crio bots para Discord com sistemas personalizados e úteis para comunidades.
+Crio bots para Discord com sistemas personalizados para servidores e comunidades.
 
 * Comandos personalizados
-* Sistemas de moderação
+* Sistemas de tickets
 * Logs
-* Tickets
+* Moderação
 * Painéis
-* Integrações
+* Sistemas de eventos
+* Integrações com APIs
 * Automação de servidores
-* Sistemas para eventos e comunidades
+* Sistemas com banco de dados
+* Bots com visual e organização
 
 ---
 
 ## ⛏️ Paper Plugins
 
-Também sei desenvolver plugins **Paper** para Minecraft, criando sistemas personalizados para servidores.
+Também sei desenvolver plugins **Paper** para servidores Minecraft.
 
 * Comandos customizados
+* Eventos personalizados
 * Sistemas administrativos
-* Eventos
-* Menus
+* Menus interativos
 * Logs
 * Integrações
-* Funcionalidades exclusivas para servidores
+* Sistemas para servidores
+* Funcionalidades exclusivas
+* Organização e performance
 
 ---
 
@@ -118,47 +132,31 @@ Também sei desenvolver plugins **Paper** para Minecraft, criando sistemas perso
 
 Uso **MongoDB** para criar sistemas com dados flexíveis, ideal para bots, sites, dashboards e aplicações modernas.
 
+| Banco       | Uso                                      |
+| ----------- | ---------------------------------------- |
+| **MongoDB** | Bots, sites, sistemas, dashboards e APIs |
+
 ---
 
-## 🧰 Ferramentas
+## 🧰 Ferramentas que uso
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=vscode,idea,git,github,windows" />
-
-## 🧰 Ferramentas
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=idea,git,github,windows" />
+<img src="https://img.shields.io/badge/Google%20Antigravity-111827?style=for-the-badge&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/IntelliJ%20IDEA-111827?style=for-the-badge&logo=intellijidea&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" />
+<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Windows-111827?style=for-the-badge&logo=windows&logoColor=0078D4" />
 
 </div>
 
-| Ferramenta        | Uso                                                                  |
-| ----------------- | -------------------------------------------------------------------- |
-| **Antigravity**   | Desenvolvimento de sites, bots, front-end, scripts e projetos com IA |
-| **IntelliJ IDEA** | Projetos maiores, Java e plugins Paper                               |
-| **Git**           | Versionamento de código                                              |
-| **GitHub**        | Repositórios e projetos                                              |
-| **Windows**       | Ambiente principal de desenvolvimento                                |
-
-## ✨ Projetos que curto fazer
-
-### 🤖 Bots de Discord
-
-Bots com sistemas úteis, bonitos e personalizados para servidores.
-
-### 🌐 Sites
-
-Sites modernos, responsivos, animados e com identidade visual forte.
-
-### 🎮 Plugins Paper
-
-Plugins para servidores Minecraft com comandos, sistemas e funções exclusivas.
-
-### 📊 Dashboards
-
-Painéis para controle de bots, servidores, logs, dados e configurações.
+| Ferramenta             | Como uso                                          |
+| ---------------------- | ------------------------------------------------- |
+| **Google Antigravity** | Sites, bots, front-end, scripts e projetos com IA |
+| **IntelliJ IDEA**      | Java, plugins Paper e projetos maiores            |
+| **Git**                | Versionamento de código                           |
+| **GitHub**             | Repositórios e projetos                           |
+| **Windows**            | Ambiente principal de desenvolvimento             |
 
 ---
 
@@ -166,7 +164,7 @@ Painéis para controle de bots, servidores, logs, dados e configurações.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,python" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,python,java" />
 
 </div>
 
@@ -178,10 +176,46 @@ Painéis para controle de bots, servidores, logs, dados e configurações.
 | **TypeScript** | Projetos mais organizados          |
 | **Node.js**    | Bots, APIs e sistemas              |
 | **Python**     | Scripts, automações e estudos      |
+| **Java**       | Plugins Paper para Minecraft       |
 
 ---
 
-## 🌌 Perfil
+## ✨ Projetos que curto desenvolver
+
+### 🤖 Bots de Discord
+
+Bots personalizados com comandos, tickets, logs, moderação, eventos, painéis e sistemas com banco de dados.
+
+### 🌐 Sites
+
+Sites modernos, responsivos e animados, com foco em visual, organização e experiência do usuário.
+
+### ⛏️ Plugins Paper
+
+Plugins para servidores Minecraft com sistemas próprios, comandos, menus, eventos e funções exclusivas.
+
+### 📊 Dashboards
+
+Painéis para gerenciar bots, servidores, usuários, logs, dados e configurações.
+
+### 🔗 Sistemas com API
+
+Integrações entre bots, sites, banco de dados e serviços externos.
+
+---
+
+## 🧠 Atualmente aprendendo
+
+* Back-End
+* APIs
+* Sistemas completos
+* Organização de projetos
+* Integração com banco de dados
+* Estruturas melhores para bots e dashboards
+
+---
+
+## 🌌 Onde me encontrar
 
 <div align="center">
 
@@ -201,6 +235,12 @@ Painéis para controle de bots, servidores, logs, dados e configurações.
 
 ### Criando bots, sites, plugins e sistemas com estilo.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:A855F7,100:7C3AED&height=120&section=footer&animation=twinkling" />
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1300&color=EC4899&center=true&vCenter=true&width=700&lines=code+with+style;front-end+with+identity;discord+bots+with+power;minecraft+plugins+with+creativity" alt="Typing SVG Footer" />
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:A855F7,100:0F0F0F&height=120&section=footer&animation=twinkling" />
 
 </div>
