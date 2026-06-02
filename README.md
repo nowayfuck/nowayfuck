@@ -126,17 +126,21 @@ Uso **MongoDB** para criar sistemas com dados flexíveis, ideal para bots, sites
 
 <img src="https://skillicons.dev/icons?i=vscode,idea,git,github,windows" />
 
+## 🧰 Ferramentas
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=idea,git,github,windows" />
+
 </div>
 
-| Ferramenta        | Uso                              |
-| ----------------- | -------------------------------- |
-| **VS Code**       | Sites, bots, scripts e front-end |
-| **IntelliJ IDEA** | Projetos maiores e plugins       |
-| **Git**           | Versionamento                    |
-| **GitHub**        | Repositórios e projetos          |
-| **Windows**       | Ambiente principal               |
-
----
+| Ferramenta        | Uso                                                                  |
+| ----------------- | -------------------------------------------------------------------- |
+| **Antigravity**   | Desenvolvimento de sites, bots, front-end, scripts e projetos com IA |
+| **IntelliJ IDEA** | Projetos maiores, Java e plugins Paper                               |
+| **Git**           | Versionamento de código                                              |
+| **GitHub**        | Repositórios e projetos                                              |
+| **Windows**       | Ambiente principal de desenvolvimento                                |
 
 ## ✨ Projetos que curto fazer
 
